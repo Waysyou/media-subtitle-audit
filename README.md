@@ -88,13 +88,15 @@ media-subtitle-audit/
 │   ├── media-subtitle-audit-v1.0.0.zip     # 可直接上传/分发的纯净 Skill ZIP 包
 │   ├── SHA256SUMS.txt                      # SHA-256 校验清单
 │   └── static-check-report.json            # 官方 check-skill.mjs 静态检查报告
-├── docs/                                   # 分镜脚本与测试方案
+├── docs/                                   # 公开分镜脚本与测试方案（01 / 04–06 为内部提交表未纳入公开仓）
 │   ├── 02-演示视频分镜与双语脚本.md
 │   └── 03-实机测试方案与用例清单.md
 ├── assets/                                 # 仓库展示图与架构海报
 ├── LICENSE                                 # MIT License
 └── README.md
 ```
+
+> **重新打包与校验说明**：若修改了 `media-subtitle-audit/` 内文件，请在仓库根目录重新生成 `dist/media-subtitle-audit-v1.0.0.zip` 并更新 `dist/SHA256SUMS.txt`；GitHub Actions 会自动校验 ZIP 包内容与源文件及 SHA-256 清单是否一致。
 
 ---
 
