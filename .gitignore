@@ -1,0 +1,25 @@
+# Local demo media & large videos (keep repo slim & copyright-clean)
+test-demo-media/
+test-demo-media-empty/
+*.mp4
+*.mkv
+*.avi
+*.mov
+dist/*.srt
+
+# Third-party kit & raw social staging folders (curated copies live in assets/)
+tools/
+social-xhs/
+social-xhs-posters/
+
+# Internal competition form drafts & personal info
+docs/01-*
+docs/04-*
+docs/05-*
+docs/06-*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,5 @@
+e178276dc7cdc1aef5a4d095333d1df76099e46157453439b44bbd31b35f93e7  media-subtitle-audit-v1.0.0.zip
+9b571b966cdc2315ad7f8d9c300edfad2ae693c0fcfd166f2c31e21b5b1aec68  media-subtitle-audit/SKILL.md
+40cdcf01bdeb8c54cbbb2ac7f22ff29029d49fc311a9fbe583b65c3dc0536950  media-subtitle-audit/references/audit-modes-and-rules.md
+33a427abce6d0a1a707e612caef3f1953c3dbc1b85a52fa120feb7177ca2872b  media-subtitle-audit/references/edge-cases-and-boundaries.md
+95d8c9e91fe50cca127d3421ae93eb8109054d7d3001e354915ed294601b5e0e  media-subtitle-audit/references/subtitle-approval-and-report.md
